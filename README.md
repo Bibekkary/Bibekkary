@@ -4,6 +4,16 @@ I build practical tools. No CS background. Love to build whatever comes to my mi
 
 ## Projects
 
+### Asli Kamai
+
+A phone app for delivery riders. You log a shift's payout, hours, petrol, and other costs, and it shows what you take home and what each hour paid. It works in English and Hindi, works offline, and keeps your data on your phone.
+
+[**Try the app**](https://golden-meadow-a6ab.apps.grok.bot)
+
+<a href="https://golden-meadow-a6ab.apps.grok.bot"><img src="./images/asli-kamai.png" alt="Asli Kamai showing a sample shift with ₹680 take-home, ₹85 per hour, after petrol and a deduction" width="280"></a>
+
+`JavaScript` `HTML` `CSS` `IndexedDB` `localStorage`
+
 ### Market Pulse Digest
 
 An automated dashboard for Indian market news. It collects headlines from public financial RSS feeds, removes duplicates, groups stories by topic, and shows the latest index quotes. GitHub Actions rebuilds it on weekdays.
