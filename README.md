@@ -1,23 +1,29 @@
-# Bibekkary
+# Hi, I'm Bibekkary
 
-I am interested in coding and currently learning Python. I am open to collaborating on projects.
+I build practical tools for market news and small-business invoicing, using Python and JavaScript.
 
 ## Projects
 
-### [Market Pulse Digest](https://github.com/Bibekkary/market-pulse-digest)
+### Market Pulse Digest
 
-A weekday digest of public financial news. It collects public RSS feeds, removes duplicates, groups stories by sector, and publishes the result with Python and GitHub Actions.
+An automated dashboard for Indian market news. It collects headlines from public financial RSS feeds, removes duplicates, groups stories by topic, and shows the latest index quotes. GitHub Actions rebuilds it on weekdays.
 
-- Live: [bibekkary.github.io/market-pulse-digest](https://bibekkary.github.io/market-pulse-digest/)
-- Source: [github.com/Bibekkary/market-pulse-digest](https://github.com/Bibekkary/market-pulse-digest)
+[**View live dashboard**](https://bibekkary.github.io/market-pulse-digest/) · [Source code](https://github.com/Bibekkary/market-pulse-digest)
 
-### [Open Invoice Studio](https://github.com/Bibekkary/open-invoice-studio)
+<a href="https://bibekkary.github.io/market-pulse-digest/"><img src="./images/market-pulse-digest.png" alt="Market Pulse dashboard with Indian index quotes and a searchable news feed" width="720"></a>
 
-A browser-based invoicing app with GST calculations, quotations, payments, and expenses. Built with vanilla HTML, CSS, and JavaScript. Data stays in the browser.
+`Python` `GitHub Actions` `pytest` `GitHub Pages`
 
-- Live: [bibekkary.github.io/open-invoice-studio](https://bibekkary.github.io/open-invoice-studio/)
-- Source: [github.com/Bibekkary/open-invoice-studio](https://github.com/Bibekkary/open-invoice-studio)
+### Open Invoice Studio
+
+A free invoicing app that runs in the browser without an account. It handles GST invoices, quotations, payments, expenses, and reports. Records stay on the user's device and can be exported as a backup.
+
+[**Try the app**](https://bibekkary.github.io/open-invoice-studio/) · [Source code](https://github.com/Bibekkary/open-invoice-studio)
+
+<a href="https://bibekkary.github.io/open-invoice-studio/"><img src="./images/open-invoice-studio.png" alt="Open Invoice Studio dashboard with sample invoices" width="720"></a>
+
+`JavaScript` `HTML` `CSS` `localStorage`
 
 ## Contact
 
-Email: [bibiekadhikary92@gmail.com](mailto:bibiekadhikary92@gmail.com)
+I'm open to collaborating on projects. Email me at [bibiekadhikary92@gmail.com](mailto:bibiekadhikary92@gmail.com).
