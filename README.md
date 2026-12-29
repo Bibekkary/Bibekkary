@@ -16,11 +16,11 @@ A phone app for delivery riders. You log a shift's payout, hours, petrol, and ot
 
 ### Market Pulse Digest
 
-An automated dashboard for Indian market news. It collects headlines from public financial RSS feeds, removes duplicates, groups stories by topic, and shows the latest index quotes. GitHub Actions rebuilds it on weekdays.
+A dashboard for Indian markets and financial news. It shows charts for Nifty 50, Sensex, Bank Nifty and India VIX, a heatmap of NSE sector indices, and prices for global indices, currencies and commodities. It also lists searchable headlines from public RSS feeds, and GitHub Actions rebuilds the page on weekdays.
 
 [**View live dashboard**](https://bibekkary.github.io/market-pulse-digest/) · [Source code](https://github.com/Bibekkary/market-pulse-digest)
 
-<a href="https://bibekkary.github.io/market-pulse-digest/"><img src="./images/market-pulse-digest.png" alt="Market Pulse dashboard with Indian index quotes and a searchable news feed" width="720"></a>
+<a href="https://bibekkary.github.io/market-pulse-digest/"><img src="./images/market-pulse-dashboard.png" alt="Market Pulse dashboard in dark theme, showing the Nifty 50 headline, index cards with small charts, and the Nifty 50 intraday chart" width="720"></a>
 
 `Python` `GitHub Actions` `pytest` `GitHub Pages`
 
