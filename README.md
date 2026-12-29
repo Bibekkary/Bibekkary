@@ -1,6 +1,6 @@
 # Hi, I'm Ishaan
 
-I build practical tools. No CS background. Love to build tools. 
+I build practical tools. No CS background. Love to build whatever comes to my mind.
 
 ## Projects
 
