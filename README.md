@@ -1,6 +1,6 @@
-# Hi, I'm Bibekkary
+# Hi, I'm Ishaan
 
-I build practical tools for market news and small-business invoicing, using Python and JavaScript.
+I build practical tools. No CS background. Love to build tools. 
 
 ## Projects
 
