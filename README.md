@@ -34,6 +34,16 @@ A free invoicing app that runs in the browser without an account. It handles GST
 
 `JavaScript` `HTML` `CSS` `localStorage`
 
+### Wapas Hisab
+
+A phone app for shoppers in India waiting on a late or short refund. You record the shop, the amount, and the promised date, and it shows what is still owed, whether the refund is late, and the next step to take. It works in English and Hindi, works offline, and keeps your data on your phone.
+
+[**Try the app**](https://jolly-summit-4af8.apps.grok.bot) · [Source code](https://github.com/Bibekkary/Wapas-Hisab)
+
+<a href="https://jolly-summit-4af8.apps.grok.bot"><img src="./images/wapas-hisab.png" alt="Wapas Hisab home screen showing ₹1,998 still owed across two sample refund cases" width="280"></a>
+
+`React` `TypeScript` `Vite` `PWA` `IndexedDB`
+
 ## Contact
 
 I'm open to collaborating on projects. Email me at [bibiekadhikary92@gmail.com](mailto:bibiekadhikary92@gmail.com).
